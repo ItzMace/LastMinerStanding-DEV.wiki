@@ -31,7 +31,9 @@ If you wish to change any further settings in other configuration files, please 
 _The values for "<...>" can be set as you wish it to be._
 
 **Setting up the playworld**
+
 _coming soon_
+
 
 **Setting up your first arena**
 1. Create the arena: `/lms create <arena_name>`
