@@ -39,7 +39,15 @@ _The values for "<...>" can be set as you wish it to be._
 
 **Setting up the playworld**
 
-_coming soon_
+_The playworld is disabled by default. You need to configure it first and then enable it._
+
+Available Commands:
+
+* Set the map name: `/lms playworld name <Name of the Map>`
+* Set the builder name: `/lms playworld builder <Builder of the Map>`
+* Set the worldborder center: `/lms playworld center <X> <Z>` or `/lms playworld center` to set it to your current location
+* Enable the playworld: `/lms playworld enable`
+* Disable the playworld: `/lms playworld disable`
 
 
 **Setting up your first arena**
