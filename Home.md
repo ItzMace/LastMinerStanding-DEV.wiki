@@ -14,10 +14,11 @@ _The values for "xyz" can be set as you wish it to be. Limit: 1-16 letters or nu
 6. Edit the copy of the _ExampleMap.yml file (Most important: "enabled: true", "world_folder: xyz", "backup_world_folder: xyz")
 7. Create a folder in the same folder like your spigot.jar and rename it to the value you've set in "world_folder"
 8. Place all of your world files into the folder of Step #7
-9. Create a new folder in the same folder like your spigot.jar and rename it to the value you've set in "backup_world_folder"
-10. Place all of your world files into the folder of Step #9
-11. Start your server
-12. Now you should see that a map was loaded. From here on, you are good to go.
+9. IMPORTANT: Remove the uid.dat from your folder of Step #7
+10. Create a new folder in the same folder like your spigot.jar and rename it to the value you've set in "backup_world_folder"
+11. Place all of your world files into the folder of Step #9
+12. Start your server
+13. Now you should see that a map was loaded. From here on, you are good to go.
 
 If you wish to change any further settings in other configuration files, please stop your server and edit them. After that, start your server again and you should be good to go.
 
