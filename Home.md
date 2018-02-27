@@ -9,9 +9,6 @@ If you are using an older version (1.1.14 and older), please use the following s
 [https://github.com/ItzMace/LastMinerStanding-DEV/wiki/Setup-1.1.14-and-older](https://github.com/ItzMace/LastMinerStanding-DEV/wiki/Setup-1.1.14-and-older)
 
 
-***
-
-
 **Version 2.0.0 and newer**
 
 If you are using the latest version of LastMinerStanding, please use this setup guide:
