@@ -42,6 +42,8 @@ _The values for "<...>" can be set as you wish it to be._
 
 _The playworld is disabled by default. You need to configure it first and then enable it._
 
+**DON'T FORGET TO COPY ALL YOUR WORLD FILES INTO THE DIRECTORY: 'plugins/LastMinerStanding/playworld_worldfiles/'**
+
 Available Commands:
 
 * Set the map name: `/lms playworld name <Name of the Map>`
