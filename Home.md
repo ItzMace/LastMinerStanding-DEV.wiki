@@ -19,6 +19,9 @@ If you are using the latest version of LastMinerStanding, please use this setup 
 [https://github.com/ItzMace/LastMinerStanding-DEV/wiki/Setup-2.0.0-and-newer](https://github.com/ItzMace/LastMinerStanding-DEV/wiki/Setup-2.0.0-and-newer)
 
 
+***
+
+
 ## FAQ
 _Will be added soon_
 
