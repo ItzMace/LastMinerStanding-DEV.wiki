@@ -17,3 +17,21 @@ If you are using an older version (1.1.14 and older), please use the following s
 If you are using the latest version of LastMinerStanding, please use this setup guide:
 
 [https://github.com/ItzMace/LastMinerStanding-DEV/wiki/Setup-2.0.0-and-newer](https://github.com/ItzMace/LastMinerStanding-DEV/wiki/Setup-2.0.0-and-newer)
+
+
+## FAQ
+_Will be added soon_
+
+
+***
+
+
+
+## Terms of Service
+
+* You are not permitted to redistribute the plugin in any form, including as a part of any software package.
+* You are not permitted to decompile or modify the plugin in any form.
+* You will not receive any refunds.
+* You will not file a chargeback, dispute, or perform any similar action. Doing so will result in your licence revoked along with further action from SpigotMC
+* The exception to this is if you have already contacted SpigotMC, and they have approved a chargeback. If this is the case, we will gladly refund your money.
+* We reserve the right to change these Terms at any time, and you agree to abide by the most recent version of this.
