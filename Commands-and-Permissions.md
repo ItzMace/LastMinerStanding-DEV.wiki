@@ -32,4 +32,5 @@ Syntax: `/command` [_Permission_]: _Description_
 * `/lms playworld center <X> <Z>` [LMS.cmd.playworld]: Sets the worldborder center location.
 * `/lms playworld center` [LMS.cmd.playworld]: Sets the worldborder center location.
 * `/lms playworld radius <radius in blocks>` [LMS.cmd.playworld]: Sets the worldborder radius of the playworld.
+* `/lms playworld item` [LMS.cmd.playworld]: Gives the player an stick to select exact item spawn locations.
 * `/lms playworld [enable/ disable]` [LMS.cmd.playworld]: Enables/ disables the playworld.
