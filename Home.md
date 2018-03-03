@@ -31,7 +31,7 @@ If you are using the latest version of LastMinerStanding, please use this setup 
 [A] No. I'll not sell or give away the source code.
 
 [Q] My server stops when a round is over? What can I do?
-[A] You need to use a restart script: https://www.spigotmc.org/threads/restart-script.468/#post-4112
+[A] You need to use a restart script: https://www.spigotmc.org/threads/468/#post-4112
 ```
 
 
