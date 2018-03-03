@@ -30,7 +30,7 @@ If you are using the latest version of LastMinerStanding, please use this setup 
 [Q] Can I get the source code to optimize the plugin for my server?
 [A] No. I'll not sell or give away the source code.
 
-[Q] My server stops when a round is over? What can I do?
+[Q] My server stops when a round is over. What can I do?
 [A] You need to use a restart script: https://www.spigotmc.org/threads/468/#post-4112
 ```
 
