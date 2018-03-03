@@ -21,14 +21,17 @@ If you are using the latest version of LastMinerStanding, please use this setup 
 
 ## FAQ
 ```
-[F] Can I get a discount?
+[Q] Can I get a discount?
 [A] No.
 
-[F] Are you looking for a collaboration?
+[Q] Are you looking for a collaboration?
 [A] Yes. Contact me here: collaboration[at]m4ce.de.
 
-[F] Can I get the source code to optimize the plugin for my server?
+[Q] Can I get the source code to optimize the plugin for my server?
 [A] No. I'll not sell or give away the source code.
+
+[Q] My server stops when a round is over? What can I do?
+[A] You need to use a restart script: https://www.spigotmc.org/threads/restart-script.468/#post-4112
 ```
 
 
