@@ -20,7 +20,13 @@ If you are using the latest version of LastMinerStanding, please use this setup 
 
 
 ## FAQ
-_Will be added soon_
+```
+[F] Can I get a discount?
+[A] No.
+
+[F] Are you looking for a collaboration?
+[A] Yes. Contact me here: collaboration[at]m4ce.de.
+```
 
 
 ***
