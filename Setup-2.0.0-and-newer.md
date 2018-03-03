@@ -15,7 +15,7 @@ _The playworld is disabled by default. You need to configure it first and then e
 
 **DON'T FORGET TO COPY ALL YOUR WORLD FILES INTO THE DIRECTORY: 'plugins/LastMinerStanding/playworld_worldfiles/'**
 
-_You filepaths should look like this: "plugins/LastMinerStanding/playworld_worldfiles/level.dat" etc._
+_Your filepaths should look like this: "plugins/LastMinerStanding/playworld_worldfiles/level.dat" etc._
 
 
 ***
