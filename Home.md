@@ -26,6 +26,9 @@ If you are using the latest version of LastMinerStanding, please use this setup 
 
 [F] Are you looking for a collaboration?
 [A] Yes. Contact me here: collaboration[at]m4ce.de.
+
+[F] Can I get the source code to optimize the plugin for my server?
+[A] No.
 ```
 
 
