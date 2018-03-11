@@ -27,6 +27,7 @@ Available Commands:
 * Set the builder name: `/lms playworld builder <Builder of the Map>`
 * Set the worldborder center: `/lms playworld center <X> <Z>` or `/lms playworld center` to set it to your current location
 * Set the worldborder radius: `/lms playworld radius <radius in blocks>`
+* Gives an item to set the item spawn locations: `/lms playworld item`
 * Enable the playworld: `/lms playworld enable`
 * Disable the playworld: `/lms playworld disable`
 
