@@ -17,11 +17,7 @@ _The playworld is disabled by default. You need to configure it first and then e
 
 _Your filepaths should look like this: "plugins/LastMinerStanding/playworld_worldfiles/level.dat" etc._
 
-
-***
-
-
-Available Commands:
+**Available Commands:**
 
 * Set the map name: `/lms playworld name <Name of the Map>`
 * Set the builder name: `/lms playworld builder <Builder of the Map>`
