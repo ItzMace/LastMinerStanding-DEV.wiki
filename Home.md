@@ -26,7 +26,7 @@ If you are using an older version (1.1.14 and older), please use the following s
 [A] No.
 
 [Q] Are you looking for a collaboration?
-[A] Yes. Contact me here: collaboration[at]m4ce.de.
+[A] Yes. Contact me here: https://www.spigotmc.org/conversations/add?to=ItzMace.
 
 [Q] Can I get the source code to optimize the plugin for my server?
 [A] No. I'll not sell or give away the source code.
