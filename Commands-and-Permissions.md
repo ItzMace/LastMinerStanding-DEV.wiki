@@ -11,7 +11,7 @@ Syntax: `/command` [_Permission_]: _Description_
 
 **Gameplay commands**
 * `/lms start` [LMS.cmd.start]: Sets the countdown of the arena to 11 seconds. (added in Version 2.0.6)
-* `/lms forcestart` [LMS.cmd.forcestart]: Same as `/start` and ignores min. amount of players to start a game. (added in Version 2.0.6)
+* `/lms forcestart` [LMS.cmd.forcestart]: Same as `/lms start` and ignores min. amount of players to start a game. (added in Version 2.0.6)
 * `/lms join <arena>`: Joins the specified arena.
 * `/lms quit`: Leaves the current arena.
 
