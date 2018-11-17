@@ -30,7 +30,7 @@ LastMinerStanding was missing lots of critical features. "Rewards for games", "C
 
 You are right. These rules are not welcoming at all. But the rules you mentioned have their reasons:
 
-* `don't tag him in messages`: I read (and try to answer) every message that is send into the #support or #suggestions channel. There is no need to @mention me in the first message being send into the channel. But you are right with saying that striking people is not appropriate in this case (more about that later).
+* `don't tag him in messages`: I read (and try to answer) every message that is send into the #support or #suggestions channel. There is no need to @mention me in the first message being send into the channel. But you are right with saying that striking people is not appropriate in this case (more about that later). (Update: This rule has been removed.)
 * `don't upload files or images`: The reason for that is **security**. I don't want users to send images or files into any channel without my permission because I dont want that some users send manipulated or dangerous files that other users download. I have never declined the sending of files into any channel when being asked.
 * `don't private message him for support`: The support channel is created to post support requests. I am not the only one answering support messages. Sometimes, users can scroll up to see any other questions and find an answer without posting another message. This is not possible when I help people in private.
 
