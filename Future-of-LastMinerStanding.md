@@ -1,6 +1,6 @@
 Dear customers, dear users,
 
-in this post, I want to clarify some intern and extern changes and improvements according to LastMinerStanding, the support Discord and more. Special thanks to [dwgr8ergolfer](https://www.spigotmc.org/members/dwgr8ergolfer.308084/) for the [detailed review](https://www.spigotmc.org/resources/30-sale-lastminerstanding-battle-royale-lastmanstanding-crackshot-support.48445/reviews#review-214600-308084) on the SpigotMC page. This is the offical answer to his feedback as I want to give it the attention it deserves. I will comment on all (important) points of his review in order to clarify some things.
+in this post, I want to clarify some intern and extern changes and improvements according to LastMinerStanding, the support Discord and more. Special thanks goes to [dwgr8ergolfer](https://www.spigotmc.org/members/dwgr8ergolfer.308084/) for the [detailed review](https://www.spigotmc.org/resources/30-sale-lastminerstanding-battle-royale-lastmanstanding-crackshot-support.48445/reviews#review-214600-308084) on the SpigotMC page. This is the offical answer to his feedback as I want to give it the attention it deserves. I will comment on all (important) points of his review in order to clarify some things.
 
 ***
 
