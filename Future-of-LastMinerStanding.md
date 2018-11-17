@@ -37,6 +37,15 @@ You are right. These rules are not welcoming at all. But the rules you mentioned
 `"And if you do accidentally do one of these things out of habit you will get a strike (3 strikes and you are banned)." - dwgr8ergolfer`
 
 Strike systems like that are unprofessional and stupid. I want to apologize to all of my customers I striked for reasonable or unreasonable reasons. I shut down the strike system and updated the rules to make the Discord server a lot more friendly and inviting. I tried to have an orderly system on the Discord server but with an unnecessary harshness.
+***
+
+## Beta program
+
+There were often cases where I released a new version and needed to publish an hotfix (example: 2.0.9 -> 2.0.9-b1). To prevent this problem and to work closer with the community on LastMinerStanding, I start the so called "Beta program". Special selected users get access to the JAR-files of LastMinerStanding about five days before they are released on SpigotMC in order to test the update for any issues. 
+
+The requirements to become a beta tester is to have LastMinerStanding purchased on SpigotMC and to be an active user on the support Discord server. Besides this requirement, I am asking users to become beta tester if I believe that they can help me with their knowledge and motivation.
+
+If you want to help me developing the plugin as a beta tester, feel free to contact me on SpigotMC: [https://www.spigotmc.org/conversations/add?to=ItzMace](https://www.spigotmc.org/conversations/add?to=ItzMace)
 
 ***
 
