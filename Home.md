@@ -22,9 +22,6 @@ If you are using an older version (1.1.14 and older), please use the following s
 
 ## FAQ
 ```
-[Q] Can I get a discount?
-[A] No.
-
 [Q] Are you looking for a collaboration?
 [A] Yes. Contact me here: https://www.spigotmc.org/conversations/add?to=ItzMace.
 
