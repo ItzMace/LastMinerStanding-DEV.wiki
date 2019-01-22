@@ -43,6 +43,6 @@ _Your filepaths should look like this: "plugins/LastMinerStanding/playworld_worl
 5. Set the lobby spawn location to YOUR CURRENT LOCATION: `/lms setlobby <arena_name>`
 6. Set the spectator respawn location to YOUR CURRENT LOCATION: `/lms setspectator <arena_name>`
 7. Set your fallback server/ world (where players will be send when the game ends!):
-* For **Multiverse-Servers**, use this command: `/lms fallback world <world_name>`
-* For **Bungeecord-Servers**, use this command: `/lms fallback server <server_name>`
+* For **Multiverse-Servers**, use this command: `/lms fallback <arena_name> world <world_name>`
+* For **Bungeecord-Servers**, use this command: `/lms fallback <arena_name> server <server_name>`
 8. Enable your arena: `/lms enable <arena_name>`
