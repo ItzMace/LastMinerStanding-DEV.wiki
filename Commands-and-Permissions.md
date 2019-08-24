@@ -36,3 +36,4 @@ Syntax: `/command` [_Permission_]: _Description_
 * `/lms playworld radius <radius in blocks>` [LMS.cmd.playworld]: Sets the worldborder radius of the playworld.
 * `/lms playworld item` [LMS.cmd.playworld]: Gives the player an stick to select exact item spawn locations.
 * `/lms playworld [enable/ disable]` [LMS.cmd.playworld]: Enables/ disables the playworld.
+* `/lms playworld findchests [<Chest Material, e.g. CHEST>]`: Finds chests in area selected with worldedit.
