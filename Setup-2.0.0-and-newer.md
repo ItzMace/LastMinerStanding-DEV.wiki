@@ -8,7 +8,7 @@ _The values for "<...>" can be set as you wish it to be._
 2. Put your downloaded LastMinerStanding-[version].jar into the "plugins" folder.
 3. Start your server.
 
-All required files will be created the first time the plugin is started. 
+All required files will be created when the plugin starts for the first time. 
 
 
 ## Step 2: Setting up your first arena
