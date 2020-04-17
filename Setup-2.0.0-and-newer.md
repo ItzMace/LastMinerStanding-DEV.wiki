@@ -26,7 +26,7 @@ All required files will be created when the plugin starts for the first time.
 
 _The playworld is disabled by default. You need to configure it first and then enable it._
 
-**Upload the files and join the playworld:**
+**Copy the files and join the playworld:**
 
 1. Copy all of your world files into the directory `plugins/LastMinerStanding/playworld_worldfiles/`. The *playworld_worldfiles* directory should not contain a world folder, but the world files like your *level.dat*. The filepaths of the files should look like this: *plugins/LastMinerStanding/playworld_worldfiles/level.dat*, ...
 2. Enter the `/lms playworld join` command to create an instance of the playworld so that you can configure it correctly.
