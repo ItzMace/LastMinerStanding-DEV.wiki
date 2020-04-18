@@ -12,7 +12,7 @@ All required files will be created when the plugin starts for the first time.
 
 
 ## Step 2: Setting up your first arena
-1. Create the arena with the command `/lms create <arena_name>`. After that, you can start the setup of your previously created arena with the command `/lms setup <arena_name>`. This will show the guide you see here ingame, but the activation of this ingame-setup is optional.
+1. Create the arena with the command `/lms create <arena_name>`. _After that, you can start the setup of your previously created arena with the command `/lms setup <arena_name>`. This will show the guide you see here ingame, but the activation of this ingame-setup is optional._
 2. Set the **minimum amount of players** there have to be to start the game with `/lms min <arena_name> <amount>`.
 3. Set the **maximum amount of players** there can be in the arena with `/lms max <arena_name> <amount>`.
 4. Set the lobby spawn location to **your current location** using the command `/lms setlobby <arena_name>`. Players, that join the arena will be teleported to this location to wait for the game to begin.
