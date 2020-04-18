@@ -12,14 +12,13 @@ All required files will be created when the plugin starts for the first time.
 
 
 ## Step 2: Setting up your first arena
-1. Create the arena with the command `/lms create <arena_name>`.
-2. Start the setup of your previously created arena with the command `/lms setup <arena_name>`.
-3. Set the **minimum amount of players** there have to be to start the game with `/lms min <arena_name> <amount>`.
-4. Set the **maximum amount of players** there can be in the arena with `/lms max <arena_name> <amount>`.
-5. Set the lobby spawn location to **your current location** using the command `/lms setlobby <arena_name>`. Players, that join the arena will be teleported to this location to wait for the game to begin.
-6. Set the spectator respawn location to **your current location** using the command `/lms setspectator <arena_name>`. Players, that die during the game will be respawned at this location.
-7. Set your fallback server/ world. This is the location/ server, where players will be send to, when the game ends or they leave the arena manually. For **Multiverse-Servers**, use the command `/lms fallback <arena_name> world <world_name>` to set the world they will be send to. For **Bungeecord-Servers**, use the command `/lms fallback <arena_name> server <server_name>` to send players to the given server (Note: You cannot set a world or a location in the fallback server for Bungeecord-Servers. You have to use another plugin on the fallback server to handle incoming players).
-8. Enable your arena using the command `/lms enable <arena_name>`.
+1. Create the arena with the command `/lms create <arena_name>`. After that, you can start the setup of your previously created arena with the command `/lms setup <arena_name>`. This will show the guide you see here ingame.
+2. Set the **minimum amount of players** there have to be to start the game with `/lms min <arena_name> <amount>`.
+3. Set the **maximum amount of players** there can be in the arena with `/lms max <arena_name> <amount>`.
+4. Set the lobby spawn location to **your current location** using the command `/lms setlobby <arena_name>`. Players, that join the arena will be teleported to this location to wait for the game to begin.
+5. Set the spectator respawn location to **your current location** using the command `/lms setspectator <arena_name>`. Players, that die during the game will be respawned at this location.
+6. Set your fallback server/ world. This is the location/ server, where players will be send to, when the game ends or they leave the arena manually. For **Multiverse-Servers**, use the command `/lms fallback <arena_name> world <world_name>` to set the world they will be send to. For **Bungeecord-Servers**, use the command `/lms fallback <arena_name> server <server_name>` to send players to the given server (Note: You cannot set a world or a location in the fallback server for Bungeecord-Servers. You have to use another plugin on the fallback server to handle incoming players).
+7. Enable your arena using the command `/lms enable <arena_name>`.
 
 
 ## Step 3: Setting up the playworld
