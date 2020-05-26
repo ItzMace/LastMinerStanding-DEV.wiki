@@ -49,12 +49,6 @@ If you want to help me developing the plugin as a beta tester, feel free to cont
 
 ***
 
-## SpigotMC 1.13 support
-
-Supporting version 1.13 is planned already. I was waiting for md_5 (owner of SpigotMC) to switch the release-"wave" from "Extreme Caution" to "Caution" (find the thread here: [https://www.spigotmc.org/threads/328883/](https://www.spigotmc.org/threads/bukkit-craftbukkit-spigot-bungeecord-1-13-development-builds.328883/)). As he updated the thread in the last time, I am starting the look into the pre-final SpigotMC api for Minecraft 1.13. The planned release for the support of Minecraft 1.13 is **LastMinerStanding 2.2.0**.
-
-***
-
 ### Message to [dwgr8ergolfer](https://www.spigotmc.org/members/dwgr8ergolfer.308084/)
 
 I want to take this opportunity to apologize for hurting your trust and thank you for your feedback that has allowed me to clarify and remedy some of the issues. I made a few mistakes, but I tried my best to improve myself and my plugin.
