@@ -13,7 +13,7 @@ In brief:
 
 When a customer clicks on your link, their browser is "cookied" for 30 days. If they buy the products that is linked to your link within 30 days, you are credited with the sale. Gumroad takes their fee, and you and me, we split the remainder.
 
-After 7 days, you will be paid out automatically by gumroad. For that, you will just have to add your PayPal-email-adress to your account. That's it!
+After 7 days, you will be paid out automatically by gumroad. For that, you will just have to add your PayPal-Email-Address to your account. That's it!
 
 
 ## How much money do I get as an affiliate?
