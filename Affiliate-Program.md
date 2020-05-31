@@ -35,7 +35,7 @@ LastMinerStanding Premium Affiliate Program is designed for **Server Owners, You
 ### Influencers will recieve the following extras when joining the program:
 * You will recieve **15% for every sale** that is referred by your unique link _(rather than 10%)_.
 * The customers that use your affiliate link will get a **5% discount on LastMinerStanding**.
-* You (the Influencer) will recieve a **50%-100% discount on LastMinerStanding** for presentation purpose.
+* You (the Influencer) will recieve a **50%-100% discount on LastMinerStanding** for presentation purpose (only if you meet special requirements, please contact me for further information).
 
 ### Influencers must meet the following conditions:
 * **Server Owner:** Your server has around **100 active players** per day.
